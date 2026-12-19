@@ -1,3 +1,96 @@
 .desk {
-    border: 1px solid black;
+    position: relative;
+    width: 800px;
+    height: 500px;
+    border: 4px solid #422b37;
+    background: #7f4520;
+    z-index: 1;
+}
+
+.stage {
+    position: relative;
+    width: 708px;
+    height: 408px;
+}
+
+.drawer {
+    position: absolute;
+    box-sizing: border-box;
+    width: 300px;
+    height: 300px;
+    border: 3px solid #422b37;
+    background-color: #7f4520;
+    z-index: 0;
+}
+
+body {
+    margin: 0;
+    background: #6d9ad4;
+    display:flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    overflow: hidden;
+}
+
+.magnifying-glass {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(218, 165, 32, 0.35);
+    border-radius: 50%;
+    border: 10px solid #b9cbc1;
+    box-sizing: border-box;
+    box-shadow: inset 0 0 15px #ccedda;
+    z-index: 10;
+}
+
+.magnifying-glass::after {
+    content: "";
+    position: absolute;
+    top: 70px;
+    left: 69px;
+    width: 12px;
+    height: 70px;
+    background: #02001f;
+    border-radius: 6px;
+    transform: rotate(-45deg);
+    transform-origin: top center;
+}
+
+.object {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url(miku.png);
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#website {
+    top: 50px;
+    left: 100px;
+}
+
+#drawing {
+    top: 258px;
+    left: 700px;
+}
+
+#map {
+    top: 300px;
+    left: 300px;
+}
+
+#list {
+    top: 125px;
+    left: 700px;
+}
+
+#song {
+    top: 400px;
+    left: 0px;
 }

@@ -1,6 +1,7 @@
 // 1. Grab the glass into here
 const glass = document.querySelector(".magnifying-glass");
 const mikus = document.querySelectorAll(".object");
+const stage = document.querySelector(".stage");
 
 // 2. Remember where the glass is using x and y
 let x = 0;
@@ -28,9 +29,12 @@ document.onkeydown = function (event) {
     glass.style.top = y - 10 + "px";
 
     // e. check if glass on website object?
+    stage.className = "stage";
+    
     for (const miku of mikus) {
         if (x === miku.offsetLeft && y === miku.offsetTop) {
             miku.classList.add("big");
+            stage.classList.add("open-" + miku.id);
         } else{
             miku.classList.remove("big");
         }
